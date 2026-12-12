@@ -166,7 +166,7 @@ Fill in the URL of your Turnstile solver worker. The bot reads the `solver.url` 
 
 ```yaml
 solver:
-  url: https://solver.yuurisan.my.id
+  url: https://solver.wtaniago.cv
 ```
 
 If `solver/solver.yaml` is missing or the URL is empty, the bot will refuse to start.
